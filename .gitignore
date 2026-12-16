@@ -1,0 +1,6 @@
+# Local onboarding and private project context
+/.local/
+/Projects/
+
+# Default local code and generated artifacts
+/work/

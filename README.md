@@ -1,0 +1,42 @@
+﻿# Coding Agent
+
+An experiment-driven coding partner that explains the question, shows the proposed code, and traces conclusions to run evidence.
+
+## Start here
+
+1. Open this folder in Codex, Claude Code, or another agent that can read Markdown.
+2. Say **“Set up this workspace.”** The agent asks how you want to work, where to keep code, and what your first project should achieve.
+3. Say **“Start an experiment for <project>”**, **“Scan gaps for <project>”**, or **“Help me prepare for a meeting.”**
+
+The agent reads [SOUL.md](SOUL.md), then [CONTEXT.md](CONTEXT.md) to choose a stage or playbook. Routine fixes have a direct route. Experiment work follows Frame → Design → Run → Review → Handoff and can return to an earlier stage when the evidence changes.
+
+## How work is organized
+
+```text
+Projects/
+  index.md
+  <project>/
+    CONTEXT.md
+    gap-engine/gaps.md
+    experiments/<experiment-id>/
+      CONTEXT.md
+      DESIGN.md
+      DECISIONS.md
+      RESULTS.md
+      Handoff.md
+work/                              # default code root
+  <project>/
+    experiments/<experiment-id>/
+      experiment.ipynb
+      runs/<run-id>/
+```
+
+The agent creates project and experiment folders as needed. Each experiment keeps its own context, learning map, decisions, and evidence links. Its code and runs live in a matching execution folder. Child experiments get their own folders and link back to their parent.
+
+Each project's [gap engine](playbooks/gap-analysis.md) looks for missing connections, weak evidence, contradictions, and unsupported beliefs. It turns a material gap into a question with a next check. Experiments link back to those questions. New evidence can close a gap, narrow it, or reopen it.
+
+## Sharing the framework
+
+The ignore rules exclude local settings, the project index and project folders, and the default code root. Core setup requires only Markdown. Existing wikis and the [Crescer summary preview](crescer-summary/README.md) are optional.
+
+Routing draws on the [Interpretable Context Methodology](https://github.com/RinDig/Interpretable-Context-Methodology). The project gap loop adapts the Vinci research vault's discovery and evidence review practices.
