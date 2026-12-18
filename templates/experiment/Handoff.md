@@ -9,7 +9,7 @@
 
 ## Verified starting point
 
-List facts with current evidence links and run IDs. Include code-root-relative notebook and artifact paths, revisions, environment, dataset identity/version, and relevant wiki sections. State what must be requested again to rerun.
+Link to the exact result sections and run IDs needed to resume. Link to provenance for paths, revisions, environment, and dataset identity. State what must be requested again and any blocker that affects the next action.
 
 ## Pending verification (when applicable)
 

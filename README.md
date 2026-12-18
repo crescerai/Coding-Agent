@@ -35,6 +35,12 @@ The agent creates project and experiment folders as needed. Each experiment keep
 
 Each project's [gap engine](playbooks/gap-analysis.md) looks for missing connections, weak evidence, contradictions, and unsupported beliefs. It turns a material gap into a question with a next check. Experiments link back to those questions. New evidence can close a gap, narrow it, or reopen it.
 
+## Inspect the flow
+
+Ask **“Show me how the context becomes code”** to see the planned inputs, functions, and outputs. Ask **“Trace this error”** to see where actual behavior differs from what a function expects. Use [`DRAW:`](DIAGRAM_GUIDE.md) for a diagram.
+
+The workflow starts with the simplest readable notebook that can answer the question. When reusable Python is needed, [extract and check it against the notebook](playbooks/notebook-to-python.md) in one pass. [Record ownership](CONTEXT.md#record-ownership) keeps measurements in results and points decisions, gaps, and handoffs back to them.
+
 ## Sharing the framework
 
 The ignore rules exclude local settings, the project index and project folders, and the default code root. Core setup requires only Markdown. Existing wikis and the [Crescer summary preview](crescer-summary/README.md) are optional.

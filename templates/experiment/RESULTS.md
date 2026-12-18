@@ -11,10 +11,10 @@ Link the hypothesis or expected behavior, baseline, and comparison criteria from
 
 Record values or point to saved non-sensitive metadata. Label failed, incomplete, invalidated, and valid runs. Link any invalidation reason and preserve the audit trail. For a subset or replay, record what ran and link the original run or intermediate artifact. Record observed duration when it helps plan future verification.
 
-## Simplification check (when applicable)
+## Notebook-to-Python comparison (when applicable)
 
-Link the verified reference run and candidate revision. State what became easier to read, which outputs were compared, the test scope, and whether the candidate was verified, reverted, or has a pending check. For partial verification, name what was checked and which revision remains the verified deliverable.
+Link the verified reference run and the Python entry point and revision. State which outputs were compared, the check scope, and whether the transfer was verified, reverted, or has a pending check. For partial verification, name which revision remains the verified reference.
 
 ## Interpretation
 
-Report observations with units, baseline, sample size, and uncertainty as applicable. Separate observations from explanations. State limitations and what remains unknown. Link the disposition decision and any follow-up test.
+Give measured claims a stable heading here so decisions, gaps, and handoffs can link directly to them. Report units, baseline, sample size, and uncertainty as applicable. Separate observations from explanations. State limitations and what remains unknown. Link any disposition decision and follow-up test.

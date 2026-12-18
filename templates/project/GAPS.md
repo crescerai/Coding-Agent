@@ -14,7 +14,7 @@ Use stable IDs within this project, such as G-001. Cite them outside this projec
 - Priority and reason:
 - Opened / last updated:
 - Which project decision it affects:
-- Evidence or missing evidence:
+- Evidence or missing evidence: <link to the measured result, or state what is missing>
 - Smallest next check and resolution criterion:
 - Related experiments and decisions:
 - Resolution, scope, and remaining uncertainty:

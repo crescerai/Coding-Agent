@@ -12,7 +12,7 @@
 <Three to five short steps from starting point to goal.>
 
 ### What it gets you
-<Expected evidence or observed numbers with units and comparisons.>
+<Expected evidence and links to the results that provide observed numbers.>
 
 ### If someone asks…
 <Likely questions and brief answers.>
@@ -36,7 +36,7 @@ See the project register at `gap-engine/gaps.md` for unanswered questions and th
 
 ## Experiments
 
-| ID and context link | Parent | Question | Status | Disposition and decision |
-|---|---|---|---|---|
+| Experiment ID and context link | Disposition decision link, when applicable |
+|---|---|
 
 Use stable IDs. Index children here and link them from their parent's context. Keep scrapped and superseded rows available for navigation.

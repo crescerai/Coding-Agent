@@ -9,7 +9,7 @@ Append one entry per decision that affects scope, assumptions, method, data sele
 - What happened: <trigger and observations available at the time>
 - Decision: <what was chosen>
 - Why: <reason, alternatives considered where relevant, and tradeoff>
-- Evidence or authority: <run, document, or user instruction>
+- Evidence or authority: <link to exact result section and run ID, source document, or user instruction>
 - Scope and effect: <what changes and where>
 - Revisit if: <condition>
 - Supersedes: <earlier ID, if any>

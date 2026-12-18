@@ -1,6 +1,6 @@
 # Review evidence
 
-**Use when:** A consequential conclusion or code change merits a focused verification pass, or a simplified notebook is being considered as the verified version.
+**Use when:** A consequential conclusion or code change merits a focused verification pass, or extracted Python is being considered as the verified implementation.
 
 ## Inputs
 

@@ -6,7 +6,7 @@ Current project and experiment context, decision entries, evidence and artifact 
 
 ## Process
 
-Write a fresh snapshot when the user requests a handoff, work pauses with an unfinished task, or a session is being restarted. Verify every claim cited as confirmed and distinguish current assumptions from excluded claims or runs. Keep the audit trail in source records and point to it by ID. Include exact next action, links, code and artifact paths, and retrieval requirements for datasets. If verification is unfinished, identify the reference run, candidate revision, completed checks, and exact next check. Include any authorized job or intermediate artifact needed for resumption.
+Write a handoff when the user requests one, work pauses with an unfinished task, or a session is being restarted. Link to verified claims and their run IDs. Distinguish current assumptions from excluded claims or runs. Keep evidence, paths, and revisions in their source records. Give the exact next action, blockers, and what must be requested again. If verification is unfinished, link the reference run, candidate revision, completed checks, and any job or intermediate needed to resume.
 
 Link open project gap IDs that affect the next action.
 

@@ -7,7 +7,9 @@ For project work without local settings, use [Setup](playbooks/setup.md) first, 
 | Set up this workspace | [Setup](playbooks/setup.md) |
 | Scan project gaps or record a material unknown | [Project gap analysis](playbooks/gap-analysis.md) |
 | Where are we? | [Where are we?](playbooks/where-are-we.md) |
-| How does it work? | [Show me how it works](playbooks/show-how-it-works.md) |
+| Show how the context was written, trace the flow, or explain where a bug appears | [Show me how it works](playbooks/show-how-it-works.md) |
+| Message starts with `DRAW:`, `DRAW:explore`, or `DRAW:present` | [DRAW guide](DIAGRAM_GUIDE.md) |
+| Move a notebook into Python scripts or modules | [Move a notebook into Python](playbooks/notebook-to-python.md) |
 | What did we learn? | [What did we learn?](playbooks/what-did-we-learn.md) |
 | Prepare a Crescer summary | [Preview for Crescer](playbooks/preview-for-crescer.md) |
 | Prepare for a meeting, rehearse, or grill me for a meeting | [Meeting prep](playbooks/meeting-prep.md) |
@@ -28,3 +30,19 @@ Playbooks are local Markdown procedures. Load one when the task or stage matches
 | [05 Handoff](stages/05-handoff/CONTEXT.md) | Preserve verified state for a new session |
 
 Use [DECISIONS.md template](templates/experiment/DECISIONS.md) for consequential decisions at either level. Project-wide decisions go at project scope. Experiment-local decisions stay with the experiment.
+
+## Record ownership
+
+Give each fact one authoritative home. Link to a section, run ID, decision ID, or code location when another file needs that fact.
+
+| Record | Owns |
+|---|---|
+| Project or experiment `CONTEXT.md` | Goals, assumptions, open questions, and planned criteria at that scope. Link to evidence for known facts. |
+| `DESIGN.md` | Planned functions, contracts, execution order, and verification approach. Link to code for implemented behavior. |
+| `RESULTS.md` | Measured values, run provenance, interpretation, and validity. Link to saved artifacts or metadata for raw details. |
+| `DECISIONS.md` | What was chosen, by whom, why, and when to revisit it. Link to the supporting result. |
+| `gap-engine/gaps.md` | Unanswered questions, closure scope, and the next useful check. Link to evidence and decisions. |
+| Index | Navigation. Link to the context or decision that owns current status and disposition. |
+| `Handoff.md` | Resume point, next action, blockers, and links to current records. |
+
+Correct a fact at its source first. Then revisit only dependent conclusions, decisions, gap statuses, or resume instructions that the correction changes. Keep chat explanations and approved external summaries traceable to their sources. Treat those summaries as dated snapshots and review a new revision when the source changes.

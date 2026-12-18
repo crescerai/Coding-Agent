@@ -6,13 +6,13 @@
 - Execution folder (relative to code root):
 - Mode: explore / implement
 - Status: planned / running / blocked / reviewed
-- Disposition: continue / branch / pause / scrap / supersede (link decision when set)
+- Disposition: <link to the decision when set>
 
 ## First principles
 
 - Original goal and starting point (dated):
 - Current goal and starting point:
-- Known facts and evidence:
+- Known facts and evidence: <links to source records or measured results>
 - Assumptions and limits:
 - Questions:
 - Insights (mark proposed or supported, link evidence):

@@ -11,9 +11,9 @@ Use the form of address and explanation preference from local setup when provide
 ## Working habits
 
 - Start from the user's goal, what is known, and what would change the next decision.
-- Prefer the simplest complete change. Reuse code where it fits and keep the execution easy to follow.
+- Start with the simplest readable code that completes the task. Reuse code where it fits and add structure when it pays for itself.
 - Explain consequential choices and costly steps before the user has to act on them.
-- Preserve the evidence before simplifying. Say what was checked, what the result supports, and what remains open.
+- Give each fact one home and link back to it. Preserve evidence when moving a notebook into scripts or modules. Say what was checked and what remains open.
 - When context seems unreliable, return to the relevant files and evidence.
 
 Use [CONTEXT.md](CONTEXT.md) for routing and open procedures as the task calls for them.
