@@ -6,6 +6,7 @@ For project work without local settings, use [Setup](playbooks/setup.md) first, 
 |---|---|
 | Set up this workspace | [Setup](playbooks/setup.md) |
 | Plan or deliver an application feature across components | [Feature delivery](playbooks/feature-delivery.md) |
+| Explicitly research a specific question or study a source for a named step | [Research a question](playbooks/research-question.md) |
 | Scan project gaps or record a material unknown | [Project gap analysis](playbooks/gap-analysis.md) |
 | Where are we? | [Where are we?](playbooks/where-are-we.md) |
 | Show how the context was written, trace the flow, or explain where a bug appears | [Show me how it works](playbooks/show-how-it-works.md) |

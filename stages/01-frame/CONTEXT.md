@@ -10,6 +10,8 @@ Use [When to ask a question](../../CONTEXT.md#when-to-ask-a-question) to resolve
 
 Use [Where are we?](../../playbooks/where-are-we.md) to orient the user at the beginning or when the question materially changes.
 
+If outside evidence could resolve a step, state the specific question and what its answer would change. Open [Research a question](../../playbooks/research-question.md) only when the user explicitly asks for that research.
+
 At project setup, initialize `Projects/<project>/gap-engine/gaps.md` from the [gap register template](../../templates/project/GAPS.md). Give each new experiment its own context directory and index entry. Link gaps and experiments in both directions. Use [Project gap analysis](../../playbooks/gap-analysis.md) to record a material new unknown.
 
 ## Outputs

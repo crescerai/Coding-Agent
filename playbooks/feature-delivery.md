@@ -10,6 +10,8 @@ Record consequential assumptions and choices in [ASSUMPTIONS.md](../templates/ex
 
 ## Design the first usable slice
 
+When the user explicitly asks to research a specific dependency or assumption, use [Research a question](research-question.md) and link the answer to the affected step.
+
 Pick one real user action that can work end to end. Trace it from its entry point to the visible result. In DESIGN.md, name the affected boundaries and what passes between them. Include data ownership, permission checks, failure behavior, or migration needs where they affect the slice. Reuse the existing stack and conventions. For a new codebase, establish the minimum setup and check command needed to build and verify the first slice.
 
 Use [STEPS.md](../templates/experiment/STEPS.md) to give each slice a completion check and link dependencies, assumptions, and decisions. Present the plan before implementation. Make material choices visible and follow the authorized scope.

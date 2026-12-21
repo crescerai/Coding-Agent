@@ -12,6 +12,8 @@ The agent reads [SOUL.md](SOUL.md), then [CONTEXT.md](CONTEXT.md) to choose a st
 
 For work across parts of an application, use [Feature delivery](playbooks/feature-delivery.md). Try **“Plan the smallest end-to-end version of <feature> in <project>. Show how we’ll verify it.”** Say **“Build and verify the first slice”** when you want implementation. Feature records live under `Projects/<project>/features/` when needed. Code stays in the application repo.
 
+For outside evidence, say **“Research step <S-ID>: <specific question>. We need the answer to decide <choice>.”** The [research playbook](playbooks/research-question.md) runs on explicit request and reports whether the evidence closes the step or leaves a check to do.
+
 ## How work is organized
 
 ```text
