@@ -10,6 +10,8 @@ An experiment-driven coding partner that explains the question, shows the propos
 
 The agent reads [SOUL.md](SOUL.md), then [CONTEXT.md](CONTEXT.md) to choose a stage or playbook. Routine fixes have a direct route. Experiment work follows Frame → Design → Run → Review → Handoff and can return to an earlier stage when the evidence changes.
 
+For work across parts of an application, use [Feature delivery](playbooks/feature-delivery.md). Try **“Plan the smallest end-to-end version of <feature> in <project>. Show how we’ll verify it.”** Say **“Build and verify the first slice”** when you want implementation. Feature records live under `Projects/<project>/features/` when needed. Code stays in the application repo.
+
 ## How work is organized
 
 ```text

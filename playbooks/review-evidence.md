@@ -15,7 +15,7 @@ Expected behavior or experiment criteria, relevant diff or revision, checks, and
 
 ## Output
 
-A short verification record with the revision or run ID, check, outcome, scope, and remaining gaps. Use RESULTS.md for experiments and the task response or existing review record for code.
+A short verification record with the revision or run ID, check, outcome, scope, and remaining gaps. Use RESULTS.md for experiments. For a feature, link the check from the relevant step in STEPS.md. For other code changes use the task response or existing review record.
 
 ## Source
 

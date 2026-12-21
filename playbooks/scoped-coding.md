@@ -15,6 +15,8 @@ The request, applicable repository instructions, the affected entry point and ca
 
 If the task needs a measured comparison, uncertain method choice, or repeated performance trials, return to workspace routing and use the experiment stages.
 
+If it needs a working flow across components and several coordinated changes, use [Feature delivery](feature-delivery.md).
+
 ## Output
 
 The scoped change and a report of the checks performed and any material gaps. A brief plan can live in the conversation.

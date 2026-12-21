@@ -5,6 +5,7 @@ Use [Setup](playbooks/setup.md) to record the user's code root and optional refe
 | Role | Folder |
 |---|---|
 | Project context, index and gap register | `Projects/<project>/` |
+| Feature context, design, steps and handoff when needed | `Projects/<project>/features/<feature-id>/` |
 | Experiment context, design, decisions, results and handoff | `Projects/<project>/experiments/<experiment-id>/` |
 | Experiment notebook and executable files | `<code-root>/<project>/experiments/<experiment-id>/` |
 | Generated run artifacts | `<code-root>/<project>/experiments/<experiment-id>/runs/<run-id>/` |

@@ -2,7 +2,7 @@
 
 ## Inputs
 
-Current project and experiment context, decision entries, evidence and artifact references, scope of user authorization, and the handoff template.
+Current project and relevant feature or experiment context, decision entries, evidence and artifact references, scope of user authorization, and the handoff template.
 
 ## Process
 
@@ -14,4 +14,4 @@ When STEPS.md exists, link the exact resume step by ID. Link applicable assumpti
 
 ## Outputs
 
-Handoff.md in the active experiment. Use a project-level Handoff.md for work across experiments and link to the individual handoffs. Update the snapshot when the resume point changes.
+Handoff.md in the active feature or experiment. Use a project-level Handoff.md for work across features or experiments and link to the individual handoffs. Update the snapshot when the resume point changes.

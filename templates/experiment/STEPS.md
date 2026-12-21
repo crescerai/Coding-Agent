@@ -1,10 +1,10 @@
-# Experiment steps
+# Work steps
 
-Use this checklist when the experiment has several meaningful steps, a blocker, or progress that someone will need to resume. Link to the goal and success criteria in CONTEXT.md. Give each step a stable ID and keep completed steps for reference.
+Use this checklist when a feature or experiment has several meaningful steps, a blocker, or progress that someone will need to resume. Link to the goal and success criteria in CONTEXT.md. Give each step a stable ID and keep completed steps for reference.
 
 ## S-001
 
-- Step: <one action that advances the experiment>
+- Step: <one action that advances the feature or experiment>
 - Status: <next / in progress / blocked / done / skipped>
 - Done when: <observable outcome or check that completes the step>
 - Dependencies: <links to relevant A-IDs, D-IDs, and prerequisite steps>

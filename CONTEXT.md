@@ -1,10 +1,11 @@
 ﻿# Workspace routing
 
-For project work without local settings, use [Setup](playbooks/setup.md) first, then return to the request. Open the matching playbook below for explicit requests it covers. For other read-only work, inspect the requested sources and answer. For a routine fix, small feature, or local cleanup with a clear outcome, open [Scoped coding](playbooks/scoped-coding.md). Use [Review evidence](playbooks/review-evidence.md) for consequential changes that need focused review. Use the experiment route for notebooks, uncertain method choices, or measured comparisons.
+For project work without local settings, use [Setup](playbooks/setup.md) first, then return to the request. Open the matching playbook below for explicit requests it covers. For other read-only work, inspect the requested sources and answer. For a routine fix, small feature, or local cleanup with a clear outcome, open [Scoped coding](playbooks/scoped-coding.md). Use [Feature delivery](playbooks/feature-delivery.md) for work that needs a usable flow across components or several coordinated slices. Use [Review evidence](playbooks/review-evidence.md) for consequential changes that need focused review. Use the experiment route for notebooks, uncertain method choices, or measured comparisons.
 
 | Request | Playbook |
 |---|---|
 | Set up this workspace | [Setup](playbooks/setup.md) |
+| Plan or deliver an application feature across components | [Feature delivery](playbooks/feature-delivery.md) |
 | Scan project gaps or record a material unknown | [Project gap analysis](playbooks/gap-analysis.md) |
 | Where are we? | [Where are we?](playbooks/where-are-we.md) |
 | Show how the context was written, trace the flow, or explain where a bug appears | [Show me how it works](playbooks/show-how-it-works.md) |
@@ -44,12 +45,12 @@ Give each fact one authoritative home. Link to a section, run ID, decision ID, o
 
 | Record | Owns |
 |---|---|
-| Project or experiment `CONTEXT.md` | Goals, open questions, and planned criteria at that scope. Link to applicable assumptions and evidence. |
+| Project, feature, or experiment `CONTEXT.md` | Goals, open questions, and planned criteria at that scope. Link to applicable assumptions and evidence. |
 | `DESIGN.md` | Planned functions, contracts, execution order, and verification approach. Link to code for implemented behavior. |
 | [`ASSUMPTIONS.md`](templates/experiment/ASSUMPTIONS.md) | Consequential assumptions, who supplied them, sources, rationale, verification status, and related decisions. |
 | `RESULTS.md` | Measured values, run provenance, interpretation, and validity. Link to saved artifacts or metadata for raw details. |
 | `DECISIONS.md` | What was chosen, by whom, why, and when to revisit it. Link to the supporting result. |
-| [`STEPS.md`](templates/experiment/STEPS.md) | Progress and completion checks for meaningful experiment steps. Link to assumptions, decisions, and evidence. |
+| [`STEPS.md`](templates/experiment/STEPS.md) | Progress and completion checks for meaningful feature or experiment steps. Link to assumptions, decisions, and evidence. |
 | `gap-engine/gaps.md` | Unanswered questions, closure scope, and the next useful check. Link to evidence and decisions. |
 | Index | Navigation. Link to the context or decision that owns current status and disposition. |
 | `Handoff.md` | Resume point and session-specific instructions. Link to the current step and blockers if tracked in STEPS.md. |

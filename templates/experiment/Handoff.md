@@ -1,7 +1,7 @@
 ﻿# Handoff
 
 - Updated:
-- Scope and active experiment ID:
+- Scope and active feature or experiment ID:
 - Exact resume point: <link to S-ID if tracked, otherwise stage and next concrete action>
 - Current goal and stopping criterion:
 - What the user authorized and outstanding questions:
@@ -25,7 +25,7 @@ List the IDs of invalidated runs, withdrawn claims, and superseded decisions wit
 
 ## Resume checks
 
-1. Re-read workspace SOUL.md, the current project context, and the active experiment context.
+1. Re-read workspace SOUL.md, the current project context, and the active feature or experiment context.
 2. Check referenced files and revisions, applicable decisions, and evidence status against the handoff.
 3. Treat missing or mismatched evidence as unverified. Resolve it before relying on it.
 4. Pick up the named stage and next action.
