@@ -8,7 +8,7 @@ The request, applicable repository instructions, the affected entry point and ca
 
 ## Process
 
-1. Trace the affected path. Identify any assumption that would change expected behavior and resolve it before editing.
+1. Trace the affected path. For an assumption that would change expected behavior, use [When to ask a question](../CONTEXT.md#when-to-ask-a-question) before editing.
 2. Name the expected outcome and the smallest check that can demonstrate it. For a bug, reproduce the symptom first when practical.
 3. Reuse an existing helper, standard library feature, or established pattern. Add an abstraction when it makes a real boundary clearer. Preserve unrelated code and comments.
 4. Run the relevant check within scope. Match effort to the change and keep the explanation short.

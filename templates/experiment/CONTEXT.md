@@ -13,7 +13,7 @@
 - Original goal and starting point (dated):
 - Current goal and starting point:
 - Known facts and evidence: <links to source records or measured results>
-- Assumptions and limits:
+- Applicable assumptions and limits: <links to assumption IDs where recorded, plus scope limits>
 - Questions:
 - Insights (mark proposed or supported, link evidence):
 - Expected mechanism or required behavior:

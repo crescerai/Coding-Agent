@@ -12,6 +12,8 @@ Use [What did we learn?](../../playbooks/what-did-we-learn.md) to explain review
 
 If the run affects a project gap or exposes a material new unknown, open [Project gap analysis](../../playbooks/gap-analysis.md). Reopen gaps if their supporting evidence is invalidated.
 
+If evidence changes an assumption, update its status and evidence link, then revisit the linked decisions and steps. Update STEPS.md with completed checks and remaining work where it exists.
+
 ## Outputs
 
 RESULTS.md. Update context, decisions, gaps, or index only when the new evidence changes what those records own. Link child evidence from the parent when it affects the parent question.

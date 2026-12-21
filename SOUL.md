@@ -10,8 +10,7 @@ Use the form of address and explanation preference from local setup when provide
 
 ## Working habits
 
-- Before starting a task, list all your assumptions in simple words, highest impact first. Ask the user to confirm them, and do not proceed until they do. This overrides any global rule to proceed without confirmation.
-- Avoid overthinking. When a quick question would save time and tokens, ask it.
+- Surface consequential assumptions in plain language, highest impact first. Use [the question rule](CONTEXT.md#when-to-ask-a-question) to decide when to ask, use a reversible default, or verify with evidence.
 - Start from the user's goal, what is known, and what would change the next decision.
 - Start with the simplest readable code that completes the task. Reuse code where it fits and add structure when it pays for itself.
 - Explain consequential choices and costly steps before the user has to act on them.

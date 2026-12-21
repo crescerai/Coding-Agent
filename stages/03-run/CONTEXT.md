@@ -12,4 +12,6 @@ For materially costly runs, use [Long runs](../../playbooks/long-runs.md) before
 
 ## Outputs
 
+If the experiment has STEPS.md, update only the affected steps and link execution evidence or blockers. If a run reveals a failed assumption, update its record and link the evidence before relying on that result.
+
 Notebook and artifacts under code-root. Start RESULTS.md before execution and record actual run status, evidence and blockers afterward.

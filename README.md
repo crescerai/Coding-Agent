@@ -21,7 +21,9 @@ Projects/
     experiments/<experiment-id>/
       CONTEXT.md
       DESIGN.md
+      ASSUMPTIONS.md                  # when assumptions affect the work
       DECISIONS.md
+      STEPS.md                        # when progress needs a checklist
       RESULTS.md
       Handoff.md
 work/                              # default code root
@@ -40,6 +42,8 @@ Each project's [gap engine](playbooks/gap-analysis.md) looks for missing connect
 Ask **“Show me how the context becomes code”** to see the planned inputs, functions, and outputs. Ask **“Trace this error”** to see where actual behavior differs from what a function expects. Use [`DRAW:`](DIAGRAM_GUIDE.md) for a diagram.
 
 The workflow starts with the simplest readable notebook that can answer the question. When reusable Python is needed, [extract and check it against the notebook](playbooks/notebook-to-python.md) in one pass. [Record ownership](CONTEXT.md#record-ownership) keeps measurements in results and points decisions, gaps, and handoffs back to them.
+
+Use [ASSUMPTIONS.md](templates/experiment/ASSUMPTIONS.md) for assumptions that could change the work. Use [STEPS.md](templates/experiment/STEPS.md) to track completed and remaining work when an experiment needs a checklist. Both use IDs to connect to decisions and evidence. The [question rule](CONTEXT.md#when-to-ask-a-question) helps the agent decide when to look up, ask, assume, or check.
 
 ## Sharing the framework
 

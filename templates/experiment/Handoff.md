@@ -2,7 +2,7 @@
 
 - Updated:
 - Scope and active experiment ID:
-- Exact resume point (stage and next concrete action):
+- Exact resume point: <link to S-ID if tracked, otherwise stage and next concrete action>
 - Current goal and stopping criterion:
 - What the user authorized and outstanding questions:
 - Open project gap IDs that affect the next action:
@@ -17,7 +17,7 @@ Link the reference run and candidate revision, what was checked, the exact next 
 
 ## Assumptions still in use
 
-List each open assumption, its impact, and how to check it. Mark disputed items explicitly.
+Link the applicable assumption IDs and identify any disputed item that affects the next action.
 
 ## Excluded from the resumed reasoning
 

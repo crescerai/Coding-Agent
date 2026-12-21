@@ -10,6 +10,7 @@ Append one entry per decision that affects scope, assumptions, method, data sele
 - Decision: <what was chosen>
 - Why: <reason, alternatives considered where relevant, and tradeoff>
 - Evidence or authority: <link to exact result section and run ID, source document, or user instruction>
+- Related assumptions: <links to applicable A-IDs, if any. Link this D-ID back from each assumption>
 - Scope and effect: <what changes and where>
 - Revisit if: <condition>
 - Supersedes: <earlier ID, if any>

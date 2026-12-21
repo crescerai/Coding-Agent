@@ -10,6 +10,8 @@ Write a handoff when the user requests one, work pauses with an unfinished task,
 
 Link open project gap IDs that affect the next action.
 
+When STEPS.md exists, link the exact resume step by ID. Link applicable assumption and decision entries instead of copying them.
+
 ## Outputs
 
 Handoff.md in the active experiment. Use a project-level Handoff.md for work across experiments and link to the individual handoffs. Update the snapshot when the resume point changes.

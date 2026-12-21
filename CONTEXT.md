@@ -31,18 +31,27 @@ Playbooks are local Markdown procedures. Load one when the task or stage matches
 
 Use [DECISIONS.md template](templates/experiment/DECISIONS.md) for consequential decisions at either level. Project-wide decisions go at project scope. Experiment-local decisions stay with the experiment.
 
+## When to ask a question
+
+1. **Check the closest source.** Read the request and the most relevant context, code, or result. Stop searching once you know the answer or know who or what can resolve it.
+2. **Name what would change.** If plausible answers would change the goal, acceptance criteria, input choice, scope, or cost of rework, ask one focused question when the user can resolve it. Say what it affects. A short question is worth asking when it saves a longer detour or prevents an expensive run.
+3. **Use a reversible default for small choices.** If the choice is easy to undo and leaves the outcome and verification intact, proceed. State the assumption when it influences the work and log it if it becomes consequential.
+4. **Use evidence for factual unknowns.** If a claim needs measurement, mark it unverified and identify the smallest useful check. Follow the normal run route when authorized. If a user answer is needed, pause only the dependent work. Follow dataset, server, and authorization rules whenever they apply.
+
 ## Record ownership
 
 Give each fact one authoritative home. Link to a section, run ID, decision ID, or code location when another file needs that fact.
 
 | Record | Owns |
 |---|---|
-| Project or experiment `CONTEXT.md` | Goals, assumptions, open questions, and planned criteria at that scope. Link to evidence for known facts. |
+| Project or experiment `CONTEXT.md` | Goals, open questions, and planned criteria at that scope. Link to applicable assumptions and evidence. |
 | `DESIGN.md` | Planned functions, contracts, execution order, and verification approach. Link to code for implemented behavior. |
+| [`ASSUMPTIONS.md`](templates/experiment/ASSUMPTIONS.md) | Consequential assumptions, who supplied them, sources, rationale, verification status, and related decisions. |
 | `RESULTS.md` | Measured values, run provenance, interpretation, and validity. Link to saved artifacts or metadata for raw details. |
 | `DECISIONS.md` | What was chosen, by whom, why, and when to revisit it. Link to the supporting result. |
+| [`STEPS.md`](templates/experiment/STEPS.md) | Progress and completion checks for meaningful experiment steps. Link to assumptions, decisions, and evidence. |
 | `gap-engine/gaps.md` | Unanswered questions, closure scope, and the next useful check. Link to evidence and decisions. |
 | Index | Navigation. Link to the context or decision that owns current status and disposition. |
-| `Handoff.md` | Resume point, next action, blockers, and links to current records. |
+| `Handoff.md` | Resume point and session-specific instructions. Link to the current step and blockers if tracked in STEPS.md. |
 
-Correct a fact at its source first. Then revisit only dependent conclusions, decisions, gap statuses, or resume instructions that the correction changes. Keep chat explanations and approved external summaries traceable to their sources. Treat those summaries as dated snapshots and review a new revision when the source changes.
+Correct a fact at its source first. Then revisit only dependent assumptions, conclusions, decisions, steps, gap statuses, or resume instructions that the correction changes. Keep chat explanations and approved external summaries traceable to their sources. Treat those summaries as dated snapshots and review a new revision when the source changes.

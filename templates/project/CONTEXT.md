@@ -22,7 +22,7 @@
 - Original goal and starting point (dated):
 - Current goal and starting point:
 - Known facts and sources:
-- Assumptions and what would invalidate them:
+- Shared assumptions: <link to project assumption IDs where recorded>
 - Questions and decision criteria:
 - Insights and evidence:
 - Constraints:
