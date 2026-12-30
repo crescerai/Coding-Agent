@@ -2,6 +2,8 @@
 
 An experiment-driven coding partner that explains the question, shows the proposed code, and traces conclusions to run evidence.
 
+The [interactive field guide](docs/coding-agent-lifecycle.html) maps the engineering lifecycle and shows example prompts and responses for each feature. Download the HTML from GitHub and open it in your browser, or open it from your clone.
+
 ## Start here
 
 1. Open this folder in Codex, Claude Code, or another agent that can read Markdown.

@@ -1,0 +1,349 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Coding Agent · Field guide</title>
+<style>
+:root{color-scheme:light;--ink:#172d2b;--muted:#49625f;--paper:#f4f3eb;--card:#fcfbf6;--line:#d9e1d8;--green:#145e53;--mint:#ddede0;--gold:#f5e4ad;--deep:#123e39}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
+:focus-visible{outline:3px solid #b26700;outline-offset:4px}a{color:#126252;text-underline-offset:.2em}h1,h2,h3,h4,p{margin:0}h1,h2{letter-spacing:-.04em;line-height:1.07}h1{font-size:clamp(2.8rem,7vw,5.35rem)}h2{font-size:clamp(1.9rem,4vw,2.9rem)}h3{font-size:1.15rem}h4{font-size:1rem;line-height:1.3}
+.wrap{width:min(1120px,calc(100% - 44px));margin:auto}.hero{background:var(--deep);color:#f9fcf5;padding:54px 0 38px}.hero p{color:#cfe5da;margin-top:14px;max-width:59ch;font-size:1.12rem}.hero .start{display:block;margin-top:22px;color:#fff;font-weight:650}.hero code{display:inline-block;background:#e4eee0;color:#173932;border-radius:5px;padding:.24rem .55rem;font-size:.94rem}
+main{padding:34px 0 44px}main>section+section{margin-top:42px}.section-intro{margin:.55rem 0 1.15rem;color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.choice{background:var(--card);padding:18px;border:1px solid var(--line);border-top:4px solid var(--green);border-radius:12px}.choice:nth-child(2){border-top-color:#a75c22}.choice:nth-child(3){border-top-color:#3d635e}.choice p{margin:.35rem 0 .75rem;color:var(--muted)}.choice q{font-weight:650;color:#23473f}.choice .kind{font-size:.82rem;color:var(--green);font-weight:750;margin-bottom:.35rem}
+.loop{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin:1rem 0 1.45rem}.loop a{background:var(--mint);padding:.33rem .68rem;border-radius:5px;font-weight:750;text-decoration:none}.loop a:hover{text-decoration:underline}.arrow{color:var(--muted);font-weight:750}
+.phase{display:grid;grid-template-columns:200px minmax(0,1fr);border-top:1px solid #cbd7cd;scroll-margin-top:1rem}.phase>header{padding:18px 15px 12px 0}.phase-label{text-transform:uppercase;letter-spacing:.08em;font-weight:800;color:var(--green);font-size:.78rem}.phase h3{line-height:1.25;margin-top:.25rem}.step{display:grid;grid-template-columns:35px minmax(0,1fr) 190px;gap:12px;padding:14px 0;align-items:start}.step+.step{border-top:1px dashed var(--line)}.index{display:grid;place-items:center;background:var(--card);border:1px solid var(--line);border-radius:50%;width:31px;height:31px;font-size:.75rem;font-weight:800;color:var(--green)}.step p{margin-top:.18rem;color:var(--muted)}.step small{display:block;margin-top:.35rem;color:#49625f;font-size:.77rem}.route{justify-self:start;background:var(--mint);border-radius:5px;padding:.22rem .5rem;font-size:.77rem;font-weight:700;color:#20493e}.phase:last-child .route{background:var(--gold);color:#54421e}
+.example{padding:22px;background:#e7eee5;border-radius:14px;border:1px solid var(--line)}.example ol{list-style:none;margin:.8rem 0;padding:0;display:flex;gap:9px;flex-wrap:wrap;align-items:center}.example li{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:.25rem .58rem;font-weight:650}.example p{color:var(--muted);margin-top:.55rem}.micro{margin-top:16px;border-top:1px solid #cbd7cd;padding-top:12px;color:var(--muted)}.micro p{margin-top:.45rem}summary{cursor:pointer;color:var(--green);font-weight:750}footer{padding:16px 0 34px;color:var(--muted);font-size:.9rem}
+@media(max-width:780px){.cards{grid-template-columns:1fr}.phase{grid-template-columns:1fr}.phase>header{padding-bottom:3px}.step{grid-template-columns:35px minmax(0,1fr)}.route{grid-column:2}.hero{padding-top:40px}}
+@media print{body,.hero{background:#fff;color:#172d2b}.hero p,.hero .start{color:var(--muted)}.hero{padding:14px 0}.wrap{width:100%}a{color:inherit}.phase,.choice,.example{break-inside:avoid}main>section+section{margin-top:20px}}
+.feature-controls{display:flex;align-items:end;flex-wrap:wrap;gap:12px;margin:0 0 16px}.feature-controls[hidden]{display:none}.feature-controls label{display:grid;gap:4px;font-size:.85rem;font-weight:720}.feature-controls input,.feature-controls select,.feature-controls button{font:inherit;min-height:42px;color:var(--ink);background:var(--card);border:1px solid #abbdb0;border-radius:7px;padding:.44rem .64rem}.feature-controls button{cursor:pointer;font-size:.88rem;font-weight:700}.feature-count{color:var(--muted);padding:.36rem 0;font-size:.88rem}.feature-table{border-collapse:collapse;width:100%;table-layout:fixed;background:var(--card);border:1px solid var(--line)}.feature-table th,.feature-table td{padding:.7rem .85rem;text-align:left;vertical-align:top;border-bottom:1px solid var(--line);overflow-wrap:anywhere}.feature-table thead{background:var(--deep);color:#fff}.feature-table thead th:first-child{width:23%}.feature-table thead th:nth-child(2){width:33%}.feature-table .group-heading th{background:var(--mint);color:var(--deep);font-size:.87rem}.feature-table td{color:var(--muted)}.feature-example summary{font-size:.89rem}.feature-example p{margin:.45rem 0 0}.feature-example q{color:var(--ink)}.draw-trace{display:flex;flex-wrap:wrap;gap:.45rem;list-style:none;padding:0;margin:.65rem 0 0}.draw-trace li{background:var(--mint);padding:.16rem .42rem;border-radius:4px;color:var(--deep);font-size:.77rem}.draw-trace li+li::before{content:"→ ";color:var(--green)}#feature-empty{padding:.9rem 0;color:var(--muted)}
+@media(max-width:640px){.feature-controls label{flex:1 1 140px;min-width:0}.feature-controls input,.feature-controls select{width:100%}.feature-table,.feature-table tbody,.feature-row,.feature-table td,.feature-table th{display:block}.feature-table [hidden]{display:none}.feature-table thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.feature-table .feature-row{padding:.45rem .8rem;border-bottom:1px solid var(--line)}.feature-table .feature-row th,.feature-table .feature-row td{padding:.22rem 0;border:0}}
+@media print{.feature-controls{display:none}.feature-table .feature-row{break-inside:avoid}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <h1>The Coding Agent<br>field guide</h1>
+    <p>Pick the route that fits the work, then follow it from the first question to a result you can explain.</p>
+    <div class="start">First time? Open the repo in your coding agent and say <code>Set up this workspace</code>.</div>
+  </div>
+</header>
+<main class="wrap">
+  <section aria-labelledby="choose-title">
+    <h2 id="choose-title">Where do I start?</h2>
+    <p class="section-intro">Choose by the outcome you want, or <a href="#features">browse all features and example prompts</a>.</p>
+    <div class="cards">
+      <article class="choice"><div class="kind">Scoped coding</div><h3>I know what needs fixing</h3><p>Trace the affected code, make the smallest change, and verify it.</p><q>Fix the import error and verify the affected path.</q></article>
+      <article class="choice"><div class="kind">Feature Delivery</div><h3>I need a working feature</h3><p>Plan one user-visible path through the pieces it needs.</p><q>Plan the smallest end-to-end version of meeting-note import.</q></article>
+      <article class="choice"><div class="kind">Experiment</div><h3>I need evidence to decide</h3><p>Define a comparison, run it, and record what the result supports.</p><q>Start an experiment to compare two ways of extracting tasks.</q></article>
+    </div>
+  </section>
+  <section aria-labelledby="map-title">
+    <h2 id="map-title">The lifecycle, mapped</h2>
+    <p class="section-intro">Each step shows where it lands in the framework. Return to an earlier step when evidence changes the plan.</p>
+    <nav class="loop" aria-label="Lifecycle phases">
+      <a href="#think">Think</a><span class="arrow" aria-hidden="true">→</span>
+      <a href="#design">Design</a><span class="arrow" aria-hidden="true">→</span>
+      <a href="#build">Build</a><span class="arrow" aria-hidden="true">→</span>
+      <a href="#verify">Verify</a><span class="arrow" aria-hidden="true">→</span>
+      <a href="#improve">Improve</a>
+    </nav>
+    <section class="phase" id="think" aria-labelledby="think-title">
+      <header><span class="phase-label">Think</span><h3 id="think-title">Reduce uncertainty</h3></header>
+      <div class="rows">
+        <article class="step" id="step-01">
+          <span class="index" aria-label="Step 01">01</span>
+          <div><h4>Discovery & requirements</h4><p>Who needs what, and how will we know it works?</p><small>Understand the problem</small></div>
+          <span class="route">Frame</span>
+        </article>
+        <article class="step" id="step-02">
+          <span class="index" aria-label="Step 02">02</span>
+          <div>
+            <h4>Feasibility &amp; research</h4>
+            <p>When you explicitly ask for research, bring one question tied to a step. Check the relevant sources, then link the finding back to that step.</p>
+            <small>Evidence answers the question → update the step. A local test is still needed → keep the step open and use the experiment route.</small>
+          </div>
+          <span class="route">Frame → Research a question</span>
+        </article>
+        <article class="step" id="step-03">
+          <span class="index" aria-label="Step 03">03</span>
+          <div><h4>Scope definition</h4><p>Agree on the first useful version and what can wait.</p><small>Define the scope and MVP</small></div>
+          <span class="route">Frame / Feature Delivery</span>
+        </article>
+      </div>
+    </section>
+    <section class="phase" id="design" aria-labelledby="design-title">
+      <header><span class="phase-label">Design</span><h3 id="design-title">Show the system before building it</h3></header>
+      <div class="rows">
+        <article class="step" id="step-04">
+          <span class="index" aria-label="Step 04">04</span>
+          <div><h4>System architecture</h4><p>Trace the user action across components and record consequential choices.</p><small>High-level design</small></div>
+          <span class="route">Feature Delivery → DESIGN.md</span>
+        </article>
+        <article class="step" id="step-05">
+          <span class="index" aria-label="Step 05">05</span>
+          <div><h4>Technical design</h4><p>Specify inputs, outputs, interfaces, and what happens when an input or service fails.</p><small>Low-level design</small></div>
+          <span class="route">Design → DESIGN.md</span>
+        </article>
+      </div>
+    </section>
+    <section class="phase" id="build" aria-labelledby="build-title">
+      <header><span class="phase-label">Build</span><h3 id="build-title">Make one complete path work</h3></header>
+      <div class="rows">
+        <article class="step" id="step-06">
+          <span class="index" aria-label="Step 06">06</span>
+          <div><h4>Project initialization</h4><p>Setup configures the agent. Feature Delivery establishes the minimum app setup and check command.</p><small>Initialize the project · Establish engineering principles</small></div>
+          <span class="route">Setup + application repo</span>
+        </article>
+        <article class="step" id="step-07">
+          <span class="index" aria-label="Step 07">07</span>
+          <div><h4>Task decomposition</h4><p>Give each slice dependencies and an observable completion check.</p><small>Break the work into manageable tasks</small></div>
+          <span class="route">Feature Delivery → STEPS.md</span>
+        </article>
+        <article class="step" id="step-08">
+          <span class="index" aria-label="Step 08">08</span>
+          <div><h4>Iterative development</h4><p>Build one end-to-end slice, verify it, and build on it. Use the route that fits the task.</p><small>Build vertical slices · Follow the coding loop · Write maintainable code</small></div>
+          <span class="route">Feature Delivery / Run / Scoped coding</span>
+        </article>
+      </div>
+    </section>
+    <section class="phase" id="verify" aria-labelledby="verify-title">
+      <header><span class="phase-label">Verify</span><h3 id="verify-title">Show the evidence</h3></header>
+      <div class="rows">
+        <article class="step" id="step-09">
+          <span class="index" aria-label="Step 09">09</span>
+          <div><h4>Quality assurance</h4><p>Check the normal path, relevant failures, and regressions. Report what actually passed.</p><small>Test throughout · Debug systematically · Review and commit · Check production requirements</small></div>
+          <span class="route">Scoped checks → Review evidence</span>
+        </article>
+      </div>
+    </section>
+    <section class="phase" id="improve" aria-labelledby="improve-title">
+      <header><span class="phase-label">Improve</span><h3 id="improve-title">Release, learn, and adjust</h3></header>
+      <div class="rows">
+        <article class="step" id="step-10">
+          <span class="index" aria-label="Step 10">10</span>
+          <div><h4>Deployment</h4><p>Use the app’s checks, rollout, and rollback. The Coding Agent records readiness and pending checks.</p><small>Deployment and CI/CD</small></div>
+          <span class="route">Application release procedures</span>
+        </article>
+        <article class="step" id="step-11">
+          <span class="index" aria-label="Step 11">11</span>
+          <div><h4>Observability & maintenance</h4><p>Use real failures and performance signals to choose improvements. Handoff tells the next session where to resume.</p><small>Monitor, maintain, and iterate</small></div>
+          <span class="route">App monitoring → gaps / Handoff</span>
+        </article>
+      </div>
+    </section>
+    <details class="micro">
+      <summary>The coding loop inside a slice</summary>
+      <p>Understand → inspect → plan → design → implement → test → debug if needed → refactor where useful → review → commit when in scope.</p>
+    </details>
+  </section>
+  <section id="features" aria-labelledby="features-title">
+    <h2 id="features-title">What can the Coding Agent do?</h2>
+    <p class="section-intro">Browse by job or search for a capability. Open an example to see a prompt and an illustrative response.</p>
+    <div class="feature-controls" hidden>
+      <label for="feature-search">Find a feature
+        <input id="feature-search" type="search" placeholder="Try “notebook” or “bug”" autocomplete="off">
+      </label>
+      <label for="feature-group">Group
+        <select id="feature-group">
+          <option value="">All groups</option>
+          <option value="setup">Set up and navigate</option>
+          <option value="plan">Understand and plan</option>
+          <option value="design">Design and explain code</option>
+          <option value="build">Build and run</option>
+          <option value="verify">Verify and preserve progress</option>
+          <option value="communicate">Communicate the work</option>
+        </select>
+      </label>
+      <button type="button" id="feature-reset">Reset</button>
+      <output class="feature-count" id="feature-count" aria-live="polite"></output>
+    </div>
+    <table class="feature-table" id="feature-table" aria-labelledby="features-title">
+      <thead><tr><th scope="col">Feature</th><th scope="col">What it does</th><th scope="col">Prompt and preview</th></tr></thead>
+      <tbody data-group="setup">
+        <tr class="group-heading"><th scope="rowgroup" colspan="3">Set up and navigate</th></tr>
+        <tr class="feature-row">
+          <th scope="row">Workspace setup</th>
+          <td>Set local preferences and project locations.</td>
+          <td><details class="feature-example"><summary>Show example</summary><p><strong>Try</strong> <q>Set up this workspace.</q></p><p>Expect a few questions about your preferred form of address, explanation style, code folder, and first project. The agent saves the answers locally.</p></details></td>
+        </tr>
+        <tr class="feature-row">
+          <th scope="row">Project organization</th>
+          <td>Create a project index and separate feature, experiment, and run records.</td>
+          <td><details class="feature-example"><summary>Show example</summary><p><strong>Try</strong> <q>Start an experiment for the Mag pipeline.</q></p><p>Expect an experiment context under the project and a matching code folder when implementation starts. Each execution gets its own run folder.</p></details></td>
+        </tr>
+        <tr class="feature-row">
+          <th scope="row">Route selection</th>
+          <td>Choose the right workflow for a fix, feature, or experiment.</td>
+          <td><details class="feature-example"><summary>Show example</summary><p><strong>Try</strong> <q>Fix the import error and verify the affected path.</q></p><p>Expect the scoped coding route: trace the affected code, make the smallest fix, and check the changed behavior.</p></details></td>
+        </tr>
+      </tbody>
+      <tbody data-group="plan">
+        <tr class="group-heading"><th scope="rowgroup" colspan="3">Understand and plan</th></tr>
+        <tr class="feature-row">
+          <th scope="row">Frame the problem</th>
+          <td>Define the goal, constraints, open questions, and success criteria.</td>
+          <td><details class="feature-example"><summary>Show example</summary><p><strong>Try</strong> <q>Walk me through CONTEXT.md. What would count as success?</q></p><p>Expect a plain-language goal and a checkable criterion. Example: one authorized user imports one note and sees one saved task.</p></details></td>
+        </tr>
+        <tr class="feature-row">
+          <th scope="row">Resolve ambiguity</th>
+          <td>Check available facts and ask when the answer changes the work.</td>
+          <td><details class="feature-example"><summary>Show example</summary><p><strong>Try</strong> <q>Help scope the Mag comparison. Ask only if it changes the test.</q></p><p>Expect one focused question if needed, such as “Do we care about peak position, strength, or both?” Each answer requires different evidence.</p></details></td>
+        </tr>
+        <tr class="feature-row">
+          <th scope="row">Research a specific question</th>
+          <td>Check outside sources on explicit request and tie the finding to a work step.</td>
+          <td><details class="feature-example"><summary>Show example</summary><p><strong>Try</strong> <q>Research step S-002. Does the API document safe retries?</q></p><p>Expect a cited answer scoped to the documented behavior. If your app still needs a duplicate-import test, that step stays open.</p></details></td>
+        </tr>
+        <tr class="feature-row">
+          <th scope="row">Find project gaps</th>
+          <td>Find missing evidence, contradictions, and unsupported beliefs.</td>
+          <td><details class="feature-example"><summary>Show example</summary><p><strong>Try</strong> <q>Scan gaps for the Mag pipeline.</q></p><p>Expect a prioritized gap and a next check. Example: “G-002: Can we reuse the same strength threshold on independent passes?”</p></details></td>
+        </tr>
+      </tbody>
+      <tbody data-group="design">
+        <tr class="group-heading"><th scope="rowgroup" colspan="3">Design and explain code</th></tr>
+        <tr class="feature-row">
+          <th scope="row">Design before coding</th>
+          <td>Show planned functions, inputs, outputs, and useful interfaces.</td>
+          <td><details class="feature-example"><summary>Show example</summary><p><strong>Try</strong> <q>Show me the proposed function map before coding.</q></p><p>Expect a short DESIGN.md outline. Example: validate_note(note) returns a usable note, then extract_tasks(note) returns candidate tasks. An abstract class is proposed only if a shared contract is useful.</p></details></td>
+        </tr>
+        <tr class="feature-row">
+          <th scope="row">Break down existing code</th>
+          <td>Trace actual functions and what they pass to each other.</td>
+          <td><details class="feature-example"><summary>Show example</summary><p><strong>Try</strong> <q>DRAW:explore how a meeting note becomes a task.</q></p><p>Expect a map checked against the entry point and code, with inputs and outputs on the main path. This is an illustrative view.</p><ol class="draw-trace" aria-label="Illustrative data flow"><li>Meeting note</li><li><code>extract_tasks()</code></li><li><code>save_task()</code></li><li>Visible task</li></ol></details></td>
+        </tr>
+        <tr class="feature-row">
+          <th scope="row">Trace a bug</th>
+          <td>Find the first boundary where observed and expected values differ.</td>
+          <td><details class="feature-example"><summary>Show example</summary><p><strong>Try</strong> <q>Trace this missing task back to the first unexpected value.</q></p><p>Expect a function and evidence. Example: “validate_task() expected an assignee ID and received an empty value. Check the identity lookup upstream.”</p></details></td>
+        </tr>
+        <tr class="feature-row">
+          <th scope="row">Draw a diagram</th>
+          <td>Visualize code flow, a failure path, or a comparison.</td>
+          <td><details class="feature-example"><summary>Show example</summary><p><strong>Try</strong> <q>DRAW:present the difference between the baseline and the candidate.</q></p><p>Expect a small labeled diagram with source links. A proposed design is marked as planned.</p></details></td>
+        </tr>
+      </tbody>
+      <tbody data-group="build">
+        <tr class="group-heading"><th scope="rowgroup" colspan="3">Build and run</th></tr>
+        <tr class="feature-row">
+          <th scope="row">Scoped coding</th>
+          <td>Fix a bounded issue with a focused check.</td>
+          <td><details class="feature-example"><summary>Show example</summary><p><strong>Try</strong> <q>Fix the empty-note error and check the existing import path.</q></p><p>Expect a small change and a report such as “Empty notes return a valid empty result. The normal import check still passes.”</p></details></td>
+        </tr>
+        <tr class="feature-row">
+          <th scope="row">Feature delivery</th>
+          <td>Plan, build, and verify a usable slice across components.</td>
+          <td><details class="feature-example"><summary>Show example</summary><p><strong>Try</strong> <q>Build and verify one note-to-task flow.</q></p><p>Expect one path through import, storage, and the visible task list, with a check that importing the same note twice saves only one task.</p></details></td>
+        </tr>
+        <tr class="feature-row">
+          <th scope="row">Notebook experiments</th>
+          <td>Run a readable comparison and preserve the evidence.</td>
+          <td><details class="feature-example"><summary>Show example</summary><p><strong>Try</strong> <q>Compare these two filters and record the results.</q></p><p>Expect a notebook with one config cell, distinct run IDs, and a RESULTS.md entry showing the baseline and measured comparison.</p></details></td>
+        </tr>
+        <tr class="feature-row">
+          <th scope="row">Handle long runs</th>
+          <td>Explain what takes time and what a cheaper check can prove.</td>
+          <td><details class="feature-example"><summary>Show example</summary><p><strong>Try</strong> <q>What can we verify without rerunning preprocessing?</q></p><p>Expect a proposal to reuse a matching saved intermediate for downstream checks, with the full rerun scope stated separately.</p></details></td>
+        </tr>
+        <tr class="feature-row">
+          <th scope="row">Move a notebook into Python</th>
+          <td>Extract reusable code and verify it against the notebook.</td>
+          <td><details class="feature-example"><summary>Show example</summary><p><strong>Try</strong> <q>Move the validated notebook into Python and compare its outputs.</q></p><p>Expect a script or module with its comparison linked to the original run. Any unchecked behavior is marked pending.</p></details></td>
+        </tr>
+      </tbody>
+      <tbody data-group="verify">
+        <tr class="group-heading"><th scope="rowgroup" colspan="3">Verify and preserve progress</th></tr>
+        <tr class="feature-row">
+          <th scope="row">Review evidence</th>
+          <td>Connect claims to tests or results and flag open checks.</td>
+          <td><details class="feature-example"><summary>Show example</summary><p><strong>Try</strong> <q>What did we learn, and what can we say confidently?</q></p><p>Expect a scoped claim such as “The saved results support agreement on peak position for these passes. Strength agreement is still open.”</p></details></td>
+        </tr>
+        <tr class="feature-row">
+          <th scope="row">Track assumptions and decisions</th>
+          <td>Record provenance and link each related assumption and decision by ID.</td>
+          <td><details class="feature-example"><summary>Show example</summary><p><strong>Try</strong> <q>Show me the assumptions behind decision D-002.</q></p><p>Expect a link from D-002 to A-001 with its source, who supplied it, and how it was or will be checked.</p></details></td>
+        </tr>
+        <tr class="feature-row">
+          <th scope="row">Track steps and status</th>
+          <td>Show what is done, blocked, and next.</td>
+          <td><details class="feature-example"><summary>Show example</summary><p><strong>Try</strong> <q>Where are we, and what’s blocking the next step?</q></p><p>Expect a short update such as “S-002 saved the reference run. S-003 is blocked until we confirm the strength tolerance.”</p></details></td>
+        </tr>
+        <tr class="feature-row">
+          <th scope="row">Hand off work</th>
+          <td>Give a fresh session an exact resume point and verified references.</td>
+          <td><details class="feature-example"><summary>Show example</summary><p><strong>Try</strong> <q>Write a handoff so the next session can resume.</q></p><p>Expect a link to the next S-ID, relevant evidence, and a note about any invalidated run or unchecked assumption.</p></details></td>
+        </tr>
+      </tbody>
+      <tbody data-group="communicate">
+        <tr class="group-heading"><th scope="rowgroup" colspan="3">Communicate the work</th></tr>
+        <tr class="feature-row">
+          <th scope="row">Meeting prep</th>
+          <td>Build a speaking sheet and rehearse one question at a time.</td>
+          <td><details class="feature-example"><summary>Show example</summary><p><strong>Try</strong> <q>Grill me for the meeting, one question at a time.</q></p><p>Expect an answer-first brief, then a question such as “What does this result support, and where does it stop applying?”</p></details></td>
+        </tr>
+        <tr class="feature-row">
+          <th scope="row">Crescer summary preview</th>
+          <td>Draft a local experiment summary for review and approval.</td>
+          <td><details class="feature-example"><summary>Show example</summary><p><strong>Try</strong> <q>Prepare a Crescer summary.</q></p><p>Expect a draft SUMMARY.md with the finding, evidence, decisions, limits, and intended audience. Company-side import is separate.</p></details></td>
+        </tr>
+      </tbody>
+    </table>
+    <p id="feature-empty" hidden>No matching features. Clear the search or choose another group.</p>
+  </section>
+  <section class="example" aria-labelledby="example-title">
+    <h2 id="example-title">One note, one visible task</h2>
+    <p>Start with one authorized user and one meeting note. Plan the flow, then say <strong>“Build and verify the first slice.”</strong></p>
+    <ol aria-label="Meeting note import flow"><li>Read note</li><li>Extract task</li><li>Validate and save</li><li>Show the task</li></ol>
+    <p><strong>Need outside evidence?</strong> At <a href="#step-02">Feasibility &amp; research</a>, try <q>Research whether the import API documents safe retries. We need to decide whether to add duplicate protection.</q> A documented guarantee can inform the design. The app still needs its own duplicate-import check.</p>
+    <p><strong>Done when:</strong> the user can see the saved task and importing the same note twice still creates only one task. If extraction quality is uncertain, test it separately and bring the evidence back to the feature.</p>
+    <p>To inspect the flow before coding, try <strong>“DRAW:explore how a meeting note becomes a task.”</strong></p>
+  </section>
+</main>
+<footer class="wrap"><a href="https://github.com/crescerai/Coding-Agent">Coding Agent repo</a> · <a href="https://github.com/crescerai/Coding-Agent/blob/main/playbooks/feature-delivery.md">Feature Delivery playbook</a> · <a href="https://github.com/crescerai/Coding-Agent/blob/main/playbooks/research-question.md">Research playbook</a></footer>
+<script>
+(() => {
+  const controls = document.querySelector(".feature-controls");
+  const search = document.querySelector("#feature-search");
+  const group = document.querySelector("#feature-group");
+  const count = document.querySelector("#feature-count");
+  const empty = document.querySelector("#feature-empty");
+  const groups = [...document.querySelectorAll("#feature-table tbody")].map(body => ({
+    body,
+    title: body.querySelector("th").textContent.toLowerCase(),
+    rows: [...body.querySelectorAll(".feature-row")].map(row => ({
+      row, text: row.textContent.toLowerCase()
+    }))
+  }));
+  function filter() {
+    const terms = search.value.toLowerCase().trim().split(/\s+/).filter(Boolean);
+    let total = 0;
+    for (const {body, title, rows} of groups) {
+      let visible = 0;
+      for (const {row, text} of rows) {
+        const matches = (!group.value || group.value === body.dataset.group) &&
+          terms.every(term => text.includes(term) || title.includes(term));
+        row.hidden = !matches;
+        if (matches) visible++;
+      }
+      body.hidden = visible === 0;
+      total += visible;
+    }
+    empty.hidden = total > 0;
+    count.textContent = total === 1 ? "1 feature" : total + " features";
+  }
+  search.addEventListener("input", filter);
+  group.addEventListener("change", filter);
+  document.querySelector("#feature-reset").addEventListener("click", () => {
+    search.value = "";
+    group.value = "";
+    filter();
+    search.focus();
+  });
+  controls.hidden = false;
+  filter();
+})();
+</script>
+</body>
+</html>
