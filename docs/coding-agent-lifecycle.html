@@ -19,6 +19,7 @@ main{padding:34px 0 44px}main>section+section{margin-top:42px}.section-intro{mar
 .feature-controls{display:flex;align-items:end;flex-wrap:wrap;gap:12px;margin:0 0 16px}.feature-controls[hidden]{display:none}.feature-controls label{display:grid;gap:4px;font-size:.85rem;font-weight:720}.feature-controls input,.feature-controls select,.feature-controls button{font:inherit;min-height:42px;color:var(--ink);background:var(--card);border:1px solid #abbdb0;border-radius:7px;padding:.44rem .64rem}.feature-controls button{cursor:pointer;font-size:.88rem;font-weight:700}.feature-count{color:var(--muted);padding:.36rem 0;font-size:.88rem}.feature-table{border-collapse:collapse;width:100%;table-layout:fixed;background:var(--card);border:1px solid var(--line)}.feature-table th,.feature-table td{padding:.7rem .85rem;text-align:left;vertical-align:top;border-bottom:1px solid var(--line);overflow-wrap:anywhere}.feature-table thead{background:var(--deep);color:#fff}.feature-table thead th:first-child{width:23%}.feature-table thead th:nth-child(2){width:33%}.feature-table .group-heading th{background:var(--mint);color:var(--deep);font-size:.87rem}.feature-table td{color:var(--muted)}.feature-example summary{font-size:.89rem}.feature-example p{margin:.45rem 0 0}.feature-example q{color:var(--ink)}.draw-trace{display:flex;flex-wrap:wrap;gap:.45rem;list-style:none;padding:0;margin:.65rem 0 0}.draw-trace li{background:var(--mint);padding:.16rem .42rem;border-radius:4px;color:var(--deep);font-size:.77rem}.draw-trace li+li::before{content:"→ ";color:var(--green)}#feature-empty{padding:.9rem 0;color:var(--muted)}
 @media(max-width:640px){.feature-controls label{flex:1 1 140px;min-width:0}.feature-controls input,.feature-controls select{width:100%}.feature-table,.feature-table tbody,.feature-row,.feature-table td,.feature-table th{display:block}.feature-table [hidden]{display:none}.feature-table thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.feature-table .feature-row{padding:.45rem .8rem;border-bottom:1px solid var(--line)}.feature-table .feature-row th,.feature-table .feature-row td{padding:.22rem 0;border:0}}
 @media print{.feature-controls{display:none}.feature-table .feature-row{break-inside:avoid}}
+.updates{margin:.9rem 0 0;padding:0;list-style:none;background:var(--card);border:1px solid var(--line);border-radius:12px}.updates li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.35rem .8rem;padding:.75rem 1rem}.updates li+li{border-top:1px solid var(--line)}.updates p{grid-column:1/-1;color:var(--muted)}.updates a{align-self:start;font-family:monospace;font-size:.87rem}
 </style>
 </head>
 <body>
@@ -32,12 +33,42 @@ main{padding:34px 0 44px}main>section+section{margin-top:42px}.section-intro{mar
 <main class="wrap">
   <section aria-labelledby="choose-title">
     <h2 id="choose-title">Where do I start?</h2>
-    <p class="section-intro">Choose by the outcome you want, or <a href="#features">browse all features and example prompts</a>.</p>
+    <p class="section-intro">Choose by the outcome you want, <a href="#features">browse feature examples</a>, or <a href="#whats-changed">see what changed</a>.</p>
     <div class="cards">
       <article class="choice"><div class="kind">Scoped coding</div><h3>I know what needs fixing</h3><p>Trace the affected code, make the smallest change, and verify it.</p><q>Fix the import error and verify the affected path.</q></article>
       <article class="choice"><div class="kind">Feature Delivery</div><h3>I need a working feature</h3><p>Plan one user-visible path through the pieces it needs.</p><q>Plan the smallest end-to-end version of meeting-note import.</q></article>
       <article class="choice"><div class="kind">Experiment</div><h3>I need evidence to decide</h3><p>Define a comparison, run it, and record what the result supports.</p><q>Start an experiment to compare two ways of extracting tasks.</q></article>
     </div>
+  </section>
+  <section id="whats-changed" aria-labelledby="changes-title">
+    <h2 id="changes-title">What changed?</h2>
+    <ol class="updates">
+      <li>
+        <h3>Interactive field guide</h3>
+        <a href="https://github.com/crescerai/Coding-Agent/commit/ff8bc11266232209a600765c2f7f6191a2920885" aria-label="Interactive field guide commit ff8bc11">ff8bc11</a>
+        <p>See where each of the 11 lifecycle steps fits. Search 22 capabilities and open a sample prompt and response for each.</p>
+      </li>
+      <li>
+        <h3>Research on request</h3>
+        <a href="https://github.com/crescerai/Coding-Agent/commit/d4d4deb7db3885554554ae6014287f300eb55200" aria-label="Scoped research commit d4d4deb">d4d4deb</a>
+        <p>Ask one question tied to a step. The agent checks the relevant sources and explains whether they settle it or a local test is still needed.</p>
+      </li>
+      <li>
+        <h3>Feature Delivery</h3>
+        <a href="https://github.com/crescerai/Coding-Agent/commit/1a46e34bab36a3b9f13b7333abc30c8bcea87283" aria-label="Feature Delivery commit 1a46e34">1a46e34</a>
+        <p>Build the smallest usable flow across components. Verify that first slice before expanding the feature.</p>
+      </li>
+      <li>
+        <h3>Assumptions, steps, and questions</h3>
+        <a href="https://github.com/crescerai/Coding-Agent/commit/faab496999d72440dc5e74f722e036ade4155295" aria-label="Assumptions and steps commit faab496">faab496</a>
+        <p>Link assumptions, decisions, and work steps by ID. The agent checks the nearest source and asks when an answer would change the work.</p>
+      </li>
+      <li>
+        <h3>One home for each fact, plus code walkthroughs</h3>
+        <a href="https://github.com/crescerai/Coding-Agent/commit/d0e29f134eca36ad03aadab063860848a5a08b7e" aria-label="Records and walkthroughs commit d0e29f1">d0e29f1</a>
+        <p>Keep measurements in results and link to them. Use <code>DRAW:</code> to trace inputs and outputs. Simplify and verify notebook logic when moving it into Python.</p>
+      </li>
+    </ol>
   </section>
   <section aria-labelledby="map-title">
     <h2 id="map-title">The lifecycle, mapped</h2>
